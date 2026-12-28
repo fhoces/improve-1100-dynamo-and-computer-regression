@@ -1,0 +1,3 @@
+row	0.71 x col1, rounded	col2 as printed	passed
+Machinery, electrical	2.27	2.27	True
+Machinery, non-electrical	1.56	1.56	True

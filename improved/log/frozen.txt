@@ -1,0 +1,78 @@
+Frozen note, study 1100: Paul A. David (1990), "The Dynamo and the Computer: An Historical Perspective on the Modern
+Productivity Paradox", AER 80(2), Papers and Proceedings, 355-361.
+Written before any regression was run. Clock (date, as printed): Mon Dec 28 15:10:19 PST 2026
+
+MAIN NUMBER
+- The essay, p. 359 (second column): "approximately half of the 5 percentage point acceleration" of US manufacturing TFP
+  growth, 1919-29 against 1909-19, accounted for by the growth of secondary electric motor capacity (it points to "my 1989
+  paper, Table 5, and pp. 26-27").
+- The 1989 companion: P. A. David, "Computer and Dynamo: The Modern Productivity Paradox in a Not-Too-Distant Mirror",
+  Warwick Economic Research Paper No. 339 (June 1989, revised July 1989). Public PDF:
+  https://warwick.ac.uk/fac/soc/economics/research/workingpapers/1989-1994/twerp339.pdf
+  sha256 96ff64ed26d6365435927bebff98aad57f238ef79f210946f670eab9bf13c71a, 70 PDF pages, fetched 28 Dec 2026.
+  Printed page = PDF page - 2.
+- The chain in the companion: footnote 17 (printed p. 26, PDF p. 28): OLS of ACCEL (Table 5 col. 2) on CHSEMHP (Table 5
+  col. 3), 15 industries: ACCEL = 0.226 + 1.21x CHSEMHP, SE (0.973) (0.508), R2(adj.) = .251, F(1,13) = 5.68.
+  The third decimal of the slope is not legible in the scan (looks like 1.211 or 1.212).
+  Footnote 18 (printed p. 27, PDF p. 29): predicted ACCEL at CHSEMHP = 1.81 (DuBoff 1979, Table 13, p. 58) is 2.42
+  points; Table 2 col. 4 gives an acceleration of 5.12 points (0.17 in 1909-19 to 5.29 in 1919-29); 2.42/5.12 is
+  "rather less than one-half".
+- Main number of this build: the predicted acceleration 2.42 and the share 2.42/5.12 = 0.473.
+
+WHAT I HAD SEEN BEFORE THIS NOTE
+- All printed targets above (from the triage page and the scan).
+- Table 5 by eye (PDF p. 39) and Table 2 by eye (PDF p. 36).
+- While choosing the match rule I added the columns by hand: mean of col. 2 is about 2.33, mean of col. 3 about 1.79.
+  So the prediction at 1.81 sits near the sample mean of CHSEMHP and would be about 2.33 even with a slope of zero.
+  I checked by hand that 0.226 + 1.21 x 1.81 = 2.42 (arithmetic on printed numbers, not a result of the build).
+- No regression has been run.
+
+MATCH RULE
+- The 4 percent band would pass "no effect" (the mean, about 2.33, is within 4 percent of 2.42). So every number must
+  round to its printed digits:
+  intercept 0.226, its SE 0.973, slope 1.21 (two decimals), its SE 0.508, R2(adj.) 0.251, F 5.68, prediction 2.42,
+  share 2.42/5.12 rounds to 0.47 and is below 0.5.
+- The main number matches when the prediction rounds to 2.42 and the slope rounds to 1.21. The other numbers are
+  further checks, reported each with its pair. The 4 percent band is reported beside each as well.
+
+INPUTS
+1. Table 5 of the companion, cols. 1 to 4, 15 industries, read from the PDF text layer of PDF p. 39 by code (the
+   numbers in the text layer agree with the scan by eye). Inputs as printed: col. 1 and 2 from Woolf (1984), Table 2,
+   with the two machinery rows of col. 2 built by the author; col. 3 and 4 from DuBoff (1979), Tables E-12c,d and 26.
+   The raw sources (Woolf 1984, Explorations in Economic History; DuBoff 1979, Arno Press) are not public: not rebuilt.
+2. CHSEMHP for all manufacturing = 1.81 and the acceleration 5.12, read by code from footnote 18 (PDF p. 29) text layer.
+   1.81 is DuBoff (1979) Table 13 as printed; 5.12 is the companion's Table 2 col. 4 (from Kendrick 1961, Table D-I).
+   Kendrick (1961) on nber.org refused the script (403): the denominator is not recomputed. For the browser.
+3. A copy typed by eye from the scan of Table 5 sits in test/ only, to check the parse.
+
+CHOICES THE PAPER LEAVES OPEN (option chosen, why)
+- C1 weights: none (the paper says "simple linear (OLS)").
+- C2 intercept: yes (footnote 17 prints one).
+- C3 standard errors: classical OLS (footnote 17 gives no other; F(1,13) = t squared for one regressor).
+- C4 inputs: the two-decimal values as printed in Table 5 (no unrounded values exist).
+- C5 direction: ACCEL on CHSEMHP (footnote 17 equation; the text says "the latter variable on the former").
+- C6 all 15 rows kept; no reason given for these 15 industries (stated in part, as the score says).
+- C7 R2(adj.) = 1 - (1-R2)(n-1)/(n-2).
+
+INTERMEDIATE CHECK (stated rule of the table's sources)
+- col. 2 of the two machinery rows = 0.71 x col. 1: electrical 0.71 x 3.2 = 2.272 -> 2.27, non-electrical
+  0.71 x 2.2 = 1.562 -> 1.56 (arithmetic on printed values; it checks the parse and the stated rule, adds no level).
+
+TESTS THAT MUST FAIL (planted errors; each must break the match of the prediction or the slope)
+- T1 no intercept.
+- T2 Kendrick col. 1 in place of Woolf col. 2 as ACCEL.
+- T3 reverse regression (CHSEMHP on ACCEL), inverted to predict ACCEL.
+- T4 one row dropped (the row with the largest CHSEMHP, paper products).
+- T5 col. 4 (share electrified in 1919) in place of col. 3.
+- T6 the parse: a missing input file stops with a clear message; a parse that does not find 15 rows stops.
+
+DIAGNOSTICS (marked as such, do not carry the level)
+- Prediction with slope set to zero (the mean of col. 2) and the 95 percent interval of the prediction at 1.81.
+
+LEVEL IF IT MATCHES
+- 6: the chain runs from inputs as printed in the companion and matches. Scored on a secondary output (the essay's
+  headline is a claim in words). Not 7: the raw sources of Table 5 are not public, and the denominator is printed.
+
+Added 28 Dec 2026, second check (Mon Dec 28 15:19:40 PST 2026): the copy of Table 5 typed by eye stays outside the public repository (the companion asks
+readers not to quote it without permission). In the repository the test compares the parse with a checksum of the parse
+that was checked by eye, and the planted errors are compared with our own result, not with the printed one.

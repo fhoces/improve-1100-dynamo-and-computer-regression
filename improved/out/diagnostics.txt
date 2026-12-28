@@ -1,0 +1,7 @@
+DIAGNOSTIC	mean of col. 2 (ACCEL) over the 15 printed rows	2.3300
+DIAGNOSTIC	mean of col. 3 (CHSEMHP) over the 15 printed rows	1.7853
+DIAGNOSTIC	printed line 0.226 + 1.21 x mean of col. 3	2.3863
+DIAGNOSTIC	mean of col. 3 at which the printed line gives the mean of col. 2	1.7388
+DIAGNOSTIC	printed F from printed slope and SE, (1.21/0.508)^2	5.673
+DIAGNOSTIC	printed R2(adj.) implied by printed F(1,13)=5.68	0.2505
+DIAGNOSTIC	rows out of the high-to-low order of col. 2	Lumber products

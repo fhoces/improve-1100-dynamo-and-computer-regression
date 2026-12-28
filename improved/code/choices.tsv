@@ -1,0 +1,10 @@
+id	choice	option taken	place in the paper
+C1	weights in the regression	none	companion, printed p. 26: "a simple linear (OLS) regression"
+C2	intercept	included	companion, footnote 17: the equation prints a constant, 0.226
+C3	standard errors	classical OLS	companion, footnote 17: none other stated; F(1,13) is the square of the slope's t ratio
+C4	input precision	two decimals as printed in Table 5	companion, Table 5; no unrounded values published
+C5	direction of the regression	ACCEL (Table 5 col. 2) on CHSEMHP (col. 3)	companion, footnote 17 equation; printed p. 26 "the latter variable on the former"
+C6	sample	all 15 industries of Table 5	companion, printed p. 26 "For the 15 industries involved"; why these 15 is not stated
+C7	adjusted R squared	1 - (1 - R2)(n - 1)/(n - 2)	companion, footnote 17 reports R2(adj.) without a formula
+C8	value at which the prediction is made	CHSEMHP = 1.81, all manufacturing	companion, footnote 18 (DuBoff 1979, Table 13, p. 58)
+C9	denominator of the share	5.12 points, as printed	companion, footnote 18 and Table 2 col. 4 (Kendrick 1961 based); not recomputed

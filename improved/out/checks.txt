@@ -1,0 +1,22 @@
+FAILED	intercept: rounds to printed digits (within 4 percent: False)	ours 0.3025	printed 0.226
+FAILED	se_intercept: rounds to printed digits (within 4 percent: False)	ours 1.0186	printed 0.973
+FAILED	slope: rounds to printed digits (within 4 percent: False)	ours 1.1356	printed 1.21
+FAILED	se_slope: rounds to printed digits (within 4 percent: False)	ours 0.5289	printed 0.508
+FAILED	r2_adj: rounds to printed digits (within 4 percent: False)	ours 0.2050	printed 0.251
+FAILED	F_1_13: rounds to printed digits (within 4 percent: False)	ours 4.6110	printed 5.68
+FAILED	predicted_accel: rounds to printed digits (within 4 percent: True)	ours 2.3580	printed 2.42
+FAILED	share 2.42/5.12: rounds to 0.47 and is below one half	ours 0.4605	printed 0.47, 'rather less than one-half'
+PASSED	n of industries	ours 15	printed 15
+PASSED	our fit equals a fit by textbook formulas on the parsed Table 5 (a, b, se of b, prediction)	ours 1.135633 vs 1.135633; 2.358012 vs 2.358012	printed equal
+PASSED	Table 5 parse equals the parse checked by eye (sha256 of the parsed table)	ours 57772898b881	printed 57772898b881
+PASSED	footnote 18 inputs parsed	ours 1.81, 5.12	printed 1.81, 5.12
+PASSED	rule under Table 5: col. 2 = 0.71 x col. 1, Machinery, electrical	ours 2.27	printed 2.27
+PASSED	rule under Table 5: col. 2 = 0.71 x col. 1, Machinery, non-electrical	ours 1.56	printed 1.56
+PASSED	T1 no intercept: must fail	ours pred 2.319, b 1.281	printed fails
+PASSED	T2 Kendrick col. 1 as ACCEL: must fail	ours pred 3.584, b 1.246	printed fails
+PASSED	T3 reverse regression, inverted: must fail	ours pred 2.437, b 4.337	printed fails
+PASSED	T4 paper products dropped: must fail	ours pred 2.323, b 1.039	printed fails
+PASSED	T5 col. 4 in place of col. 3: must fail	ours pred -2.252, b -3.916	printed fails
+PASSED	T6 missing input stops with a message	ours (1, 'STOP:')	printed nonzero, STOP
+PASSED	T7 wrong file refused by checksum	ours (1, 'STOP:')	printed nonzero, STOP
+13 passed, 8 failed
