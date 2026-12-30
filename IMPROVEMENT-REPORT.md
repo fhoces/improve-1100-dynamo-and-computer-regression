@@ -5,14 +5,14 @@
 | Study | The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox |
 | Authors | Paul A. David, 1990 |
 | Version used | American Economic Review 80(2), Papers and Proceedings, pp. 355-361 (https://www.jstor.org/stable/2006600), with its 1989 companion by the same author, Warwick Economic Research Paper No. 339 (https://warwick.ac.uk/fac/soc/economics/research/workingpapers/1989-1994/twerp339.pdf) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 5 of 7: the regression and the prediction run from the values printed in the companion and the main number misses; marks "inputs as printed", "scored on a secondary output" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 4 of 6: the regression and the prediction run from the values printed in the companion and the main number misses; marks "inputs as printed", "scored on a secondary output" |
 | Date | 28 December 2026 |
 | Done by | Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.03 dollars at API list prices: 1.60 for the searches, the code and its checks and 2.43 for the second check and this repository |
 
 ## 1. Summary
-The essay states that about half of the 5 point acceleration of US manufacturing productivity growth in the 1920s is accounted for by the growth of electric motor capacity, and it sends the reader to the author's 1989 paper for the calculation. No code or data were published. This improvement reruns that calculation from the values the 1989 paper prints and finds a predicted acceleration of 2.36 points (46 percent of 5.12) against the printed 2.42 (47 percent): the words of the essay hold, the printed digits are not reproduced, so the score is 5.
+The essay states that about half of the 5 point acceleration of US manufacturing productivity growth in the 1920s is accounted for by the growth of electric motor capacity, and it sends the reader to the author's 1989 paper for the calculation. No code or data were published. This improvement reruns that calculation from the values the 1989 paper prints and finds a predicted acceleration of 2.36 points (46 percent of 5.12) against the printed 2.42 (47 percent): the words of the essay hold, the printed digits are not reproduced, so the score is 4.
 
 ## 2. What the authors published
 The essay (no tables, no data) and the 1989 companion paper, which prints the data of the regression (its Table 5, 15 industries), the regression results (footnote 17, printed p. 26) and the prediction (footnote 18, printed p. 27). Searched on 28 December 2026: GitHub repositories (two searches, nothing), DataCite (nothing), Zenodo (nothing related), Harvard Dataverse (the site refused the script; for the browser). Earlier searches by the census, 1 December 2026: the article's pages, GitHub, Zenodo, OSF (down), Dataverse, two web searches; nothing.
