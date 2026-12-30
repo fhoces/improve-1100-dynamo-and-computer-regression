@@ -6,7 +6,7 @@
 | Authors | Paul A. David, 1990 |
 | Version used | American Economic Review 80(2), Papers and Proceedings, pp. 355-361 (https://www.jstor.org/stable/2006600), with its 1989 companion by the same author, Warwick Economic Research Paper No. 339 (https://warwick.ac.uk/fac/soc/economics/research/workingpapers/1989-1994/twerp339.pdf) |
 | Census score before | 2 of 6: method described in detail; no code or data published |
-| Census score after | 4 of 6: the regression and the prediction run from the values printed in the companion and the main number misses; marks "inputs as printed", "scored on a secondary output" |
+| Census score after | 5 of 6 since 29 December 2026 (matches, from processed data or inputs as printed), under the match rule of that date: within 10 percent of the printed number (note of 29 December 2026 below). Before: 4 of 6: the regression and the prediction run from the values printed in the companion and the main number misses; marks "inputs as printed", "scored on a secondary output" |
 | Date | 28 December 2026 |
 | Done by | Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.03 dollars at API list prices: 1.60 for the searches, the code and its checks and 2.43 for the second check and this repository |
@@ -43,3 +43,9 @@ Python 3.11 with NumPy and PyMuPDF. From the folder `improved/`, with the 1989 p
 
 ## 9. Files
 `improved/code/read_companion.py` (reads Table 5 and footnote 18 from the PDF), `improved/code/run_all.py` (regression, prediction, share), `improved/code/choices.tsv`; `improved/test/test_all.py` (checks against the printed numbers, checks of our own chain, planted errors, diagnostics); `improved/out/` (results, checks, choices, diagnostics); `improved/log/frozen.txt` (the note written before any regression was run); `improved/inputs/SOURCES.tsv` (address and checksum of the one input). Nothing of the author's is included: no copy of the papers and no typed copy of their tables.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. This report was written under the earlier rule (within 4 percent, and in some cases rounding to the printed digits). Nothing in the code or the outputs changed. The two numbers that the rule fixed before the run names are both within 10 percent: the prediction, 2.36 against 2.42 (2.5 percent below), and the slope, 1.136 against 1.21 (6.1 percent below). A match. A known wrong version, a slope of zero, predicts about 2.33, which also falls within 10 percent. The project lead chose that a known wrong version inside the threshold does not make a match a miss; it is said beside the result, as here. The intercept, a side number, still misses (0.303 against 0.226).
+
+29 December 2026: level 4 to 5, match rule changed to within 10 percent of the printed number (was 4 percent and rounding).
